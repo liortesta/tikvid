@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+
+# Runtime data (contains API keys and user data)
+data/*.json
+!data/.gitkeep
+
+# Uploaded content
+uploads/videos/*
+uploads/images/*
+!uploads/videos/.gitkeep
+!uploads/images/.gitkeep
+
+# Environment
+.env
+.env.local
+.env.production
+
+# Original archive
+tiktok-app.zip
+
+# Test scripts
+test-agent.sh
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# Logs
+*.log
+npm-debug.log*
+
+# Generated OG image (regenerated at build)
+public/og-image.png

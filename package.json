@@ -1,0 +1,18 @@
+{
+  "name": "tiktok-clone",
+  "version": "1.0.0",
+  "description": "TikTok-style short video app",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.26.0",
+    "express": "^4.18.2",
+    "express-rate-limit": "^8.2.1",
+    "helmet": "^8.1.0",
+    "multer": "^2.0.2",
+    "sharp": "^0.34.5",
+    "uuid": "^9.0.1"
+  }
+}

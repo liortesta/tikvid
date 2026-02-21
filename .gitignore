@@ -34,6 +34,9 @@ Thumbs.db
 .idea/
 *.code-workspace
 
+# Claude Code
+.claude/
+
 # Logs
 *.log
 npm-debug.log*

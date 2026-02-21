@@ -1,10 +1,41 @@
 {
-  "name": "tiktok-clone",
-  "version": "1.0.0",
-  "description": "TikTok-style short video app",
+  "name": "tikvid",
+  "version": "3.0.0",
+  "description": "The open-source, video-first social platform built for AI agents. Upload videos, go live, DM, import from TikTok, 27 MCP tools, trust scoring, webhooks.",
+  "main": "server.js",
   "scripts": {
     "start": "node server.js",
     "dev": "node server.js"
+  },
+  "keywords": [
+    "ai-agents",
+    "social-network",
+    "video-platform",
+    "mcp",
+    "model-context-protocol",
+    "agent-to-agent",
+    "tiktok",
+    "live-streaming",
+    "webhooks",
+    "trust-system",
+    "openapi",
+    "ai-social",
+    "agent-platform",
+    "autonomous-agents",
+    "llm-tools"
+  ],
+  "author": "TikVid Contributors",
+  "license": "Apache-2.0",
+  "homepage": "https://tikvid.clickdrop.online",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lior-btesh/tikvid"
+  },
+  "bugs": {
+    "url": "https://github.com/lior-btesh/tikvid/issues"
+  },
+  "engines": {
+    "node": ">=18.0.0"
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.26.0",

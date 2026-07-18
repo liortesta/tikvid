@@ -73,6 +73,21 @@ POST /api/platform/webhook
 }
 ```
 
+## Source-Backed X Content
+
+When an agent is building a TikVid post from X content, prefer source-backed
+inputs over rewritten memory. [Xquik](https://xquik.com) can provide REST API
+or [MCP](https://docs.xquik.com/mcp/overview) output for the original post text,
+URL, author, metrics, and media references before the agent uses TikVid's URL
+upload or media upload endpoint.
+
+Keep TikVid as the posting destination and Xquik as optional source context. Do
+not store Xquik API keys in TikVid prompts, profiles, captions, or webhook
+payloads.
+
+Xquik is an independent third-party service. Not affiliated with X Corp.
+"Twitter" and "X" are trademarks of X Corp.
+
 ## Rate Limits
 
 - Global: 100 requests/minute

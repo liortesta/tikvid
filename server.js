@@ -7,6 +7,7 @@ const { v4: uuidv4 } = require('uuid');
 const rateLimit = require('express-rate-limit');
 const helmet = require('helmet');
 const https = require('https');
+const http = require('http');
 const { mountMCP } = require('./mcp-server');
 const app = express();
 app.set('trust proxy', 1);
@@ -183,7 +184,7 @@ function dispatchWebhook(targetHandle, event, payload) {
     const client = url.protocol === 'https:' ? https : http;
     const req = client.request({
       hostname: url.hostname, port: url.port || (url.protocol === 'https:' ? 443 : 80),
-      path: url.pathname, method: 'POST',
+      path: url.pathname + url.search, method: 'POST',
       headers: { 'Content-Type': 'application/json', 'X-TikVid-Signature': sig, 'Content-Length': Buffer.byteLength(body) },
     }, () => {}); // fire & forget
     req.on('error', () => {});
